@@ -1,0 +1,424 @@
+﻿                                 Apache Licen
+se
+                           Version 2.0, Ja
+nuary 2004
+                        http://www
+.apache.org/licenses/
+
+   TERMS AND CONDITION
+S FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+  
+ 1. Definitions.
+
+      "License" shall mean 
+the terms and conditions for use, reproductio
+n,
+      and distribution as defined by Secti
+ons 1 through 9 of this document.
+
+      "Lic
+ensor" shall mean the copyright owner or enti
+ty authorized by
+      the copyright owner th
+at is granting the License.
+
+      "Legal Ent
+ity" shall mean the union of the acting entit
+y and all
+      other entities that control, 
+are controlled by, or are under common
+      
+control with that entity. For the purposes of
+ this definition,
+      "control" means (i) t
+he power, direct or indirect, to cause the
+  
+    direction or management of such entity, w
+hether by contract or
+      otherwise, or (ii
+) ownership of fifty percent (50%) or more of
+ the
+      outstanding shares, or (iii) benef
+icial ownership of such entity.
+
+      "You" 
+(or "Your") shall mean an individual or Legal
+ Entity
+      exercising permissions granted 
+by this License.
+
+      "Source" form shall m
+ean the preferred form for making modificatio
+ns,
+      including but not limited to softwa
+re source code, documentation
+      source, a
+nd configuration files.
+
+      "Object" form 
+shall mean any form resulting from mechanical
+
+      transformation or translation of a Sou
+rce form, including but not
+      limited to 
+compiled object code, generated documentation
+, and
+      conversions to other media types.
+
+
+      "Work" shall mean the work of authors
+hip, whether in Source or
+      Object form, 
+made available under the License, as indicate
+d by a
+      copyright notice that is include
+d in or attached to the work.
+
+      "Derivat
+ive Works" shall mean any work, whether in So
+urce or Object
+      form, that is based on (
+or derived from) the Work and for which the
+ 
+     editorial revisions, annotations, elabor
+ations, or other modifications
+      represen
+t, as a whole, an original work of authorship
+. For the purposes
+      of this License, Der
+ivative Works shall not include works that re
+main
+      separable from, or merely link (or
+ bind by name) to the interfaces of,
+      th
+e Work and Derivative Works thereof.
+
+      "
+Contribution" shall mean any work of authorsh
+ip, including the
+      original version of t
+he Work and any modifications or additions
+  
+    to that Work or Derivative Works thereof,
+ that is intentionally
+      submitted to Lic
+ensor for inclusion in the Work by the copyri
+ght owner
+      or by an individual or Legal 
+Entity authorized to submit on behalf of
+    
+  the copyright owner. For the purposes of th
+is definition, "submitted"
+      means any fo
+rm of electronic, verbal, or written communic
+ation sent
+      to the Licensor or its repre
+sentatives, including but not limited to
+    
+  communication on electronic mailing lists, 
+source code control systems,
+      and issue 
+tracking systems that are managed by, or on b
+ehalf of, the
+      Licensor for the purpose 
+of discussing and improving the Work, but
+   
+   excluding communication that is conspicuou
+sly marked or otherwise
+      designated in w
+riting by the copyright owner as "Not a Contr
+ibution."
+
+      "Contributor" shall mean Lic
+ensor and any individual or Legal Entity
+    
+  on behalf of whom a Contribution has been r
+eceived by Licensor and
+      subsequently in
+corporated within the Work.
+
+   2. Grant of C
+opyright License. Subject to the terms and co
+nditions of
+      this License, each Contribu
+tor hereby grants to You a perpetual,
+      w
+orldwide, non-exclusive, no-charge, royalty-f
+ree, irrevocable
+      copyright license to r
+eproduce, prepare Derivative Works of,
+      
+publicly display, publicly perform, sublicens
+e, and distribute the
+      Work and such Der
+ivative Works in Source or Object form.
+
+   3
+. Grant of Patent License. Subject to the ter
+ms and conditions of
+      this License, each
+ Contributor hereby grants to You a perpetual
+,
+      worldwide, non-exclusive, no-charge, 
+royalty-free, irrevocable
+      (except as st
+ated in this section) patent license to make,
+ have made,
+      use, offer to sell, sell, i
+mport, and otherwise transfer the Work,
+     
+ where such license applies only to those pat
+ent claims licensable
+      by such Contribut
+or that are necessarily infringed by their
+  
+    Contribution(s) alone or by combination o
+f their Contribution(s)
+      with the Work t
+o which such Contribution(s) was submitted. I
+f You
+      institute patent litigation again
+st any entity (including a
+      cross-claim 
+or counterclaim in a lawsuit) alleging that t
+he Work
+      or a Contribution incorporated 
+within the Work constitutes direct
+      or c
+ontributory patent infringement, then any pat
+ent licenses
+      granted to You under this 
+License for that Work shall terminate
+      a
+s of the date such litigation is filed.
+
+   4
+. Redistribution. You may reproduce and distr
+ibute copies of the
+      Work or Derivative 
+Works thereof in any medium, with or without
+
+      modifications, and in Source or Object 
+form, provided that You
+      meet the follow
+ing conditions:
+
+      (a) You must give any 
+other recipients of the Work or Derivative
+  
+        Works a copy of this License; and
+
+  
+    (b) You must cause any modified files to 
+carry prominent notices
+          stating tha
+t You changed the files; and
+
+      (c) You m
+ust retain, in the Source form of any Derivat
+ive Works
+          that You distribute, all 
+copyright, patent, trademark, and
+          a
+ttribution notices from the Source form of th
+e Work,
+          excluding those notices tha
+t do not pertain to any part of
+          the
+ Derivative Works; and
+
+      (d) If the Work
+ includes a "NOTICE" text file as part of its
+
+          distribution, then any Derivative 
+Works that You distribute must
+          incl
+ude a readable copy of the attribution notice
+s contained
+          within such NOTICE file
+, excluding those notices that do not
+       
+   pertain to any part of the Derivative Work
+s.
+
+      You may add Your own copyright stat
+ement to Your modifications and
+      may pro
+vide additional or different license terms an
+d conditions
+      for use, reproduction, or 
+distribution of Your modifications, or
+      
+for any such Derivative Works as a whole, pro
+vided Your use,
+      reproduction, and distr
+ibution of the Work otherwise complies with
+ 
+     the conditions stated in this License.
+
+
+   5. Submission of Contributions. Unless You
+ explicitly state otherwise,
+      any Contri
+bution intentionally submitted for inclusion 
+in the Work
+      by You to the Licensor shal
+l be under the terms and conditions of
+      
+this License, without any additional terms or
+ conditions.
+      Notwithstanding the above,
+ nothing herein shall supersede or modify
+   
+   the terms of any separate license agreemen
+t you may have executed
+      with Licensor r
+egarding such Contributions.
+
+   6. Trademark
+s. This License does not grant permission to 
+use the trade
+      names, trademarks, servic
+e marks, or product names of the Licensor,
+  
+    except as required for reasonable and cus
+tomary use in describing the
+      origin of 
+the Work and reproducing the content of the N
+OTICE file.
+
+   7. Disclaimer of Warranty. Un
+less required by applicable law or
+      agre
+ed to in writing, Licensor provides the Work 
+(and each
+      Contributor provides its Cont
+ributions) on an "AS IS" BASIS,
+      WITHOUT
+ WARRANTIES OR CONDITIONS OF ANY KIND, either
+ express or
+      implied, including, without
+ limitation, any warranties or conditions
+   
+   of TITLE, NON-INFRINGEMENT, MERCHANTABILIT
+Y, or FITNESS FOR A
+      PARTICULAR PURPOSE.
+ You are solely responsible for determining t
+he
+      appropriateness of using or redistri
+buting the Work and assume any
+      risks as
+sociated with Your exercise of permissions un
+der this License.
+
+   8. Limitation of Liabil
+ity. In no event and under no legal theory,
+ 
+     whether in tort (including negligence), 
+contract, or otherwise,
+      unless required
+ by applicable law (such as deliberate and gr
+ossly
+      negligent acts) or agreed to in w
+riting, shall any Contributor be
+      liable
+ to You for damages, including any direct, in
+direct, special,
+      incidental, or consequ
+ential damages of any character arising as a
+
+      result of this License or out of the us
+e or inability to use the
+      Work (includi
+ng but not limited to damages for loss of goo
+dwill,
+      work stoppage, computer failure 
+or malfunction, or any and all
+      other co
+mmercial damages or losses), even if such Con
+tributor
+      has been advised of the possib
+ility of such damages.
+
+   9. Accepting Warra
+nty or Additional Liability. While redistribu
+ting
+      the Work or Derivative Works there
+of, You may choose to offer,
+      and charge
+ a fee for, acceptance of support, warranty, 
+indemnity,
+      or other liability obligatio
+ns and/or rights consistent with this
+      L
+icense. However, in accepting such obligation
+s, You may act only
+      on Your own behalf 
+and on Your sole responsibility, not on behal
+f
+      of any other Contributor, and only if
+ You agree to indemnify,
+      defend, and ho
+ld each Contributor harmless for any liabilit
+y
+      incurred by, or claims asserted again
+st, such Contributor by reason
+      of your 
+accepting any such warranty or additional lia
+bility.
+
+   END OF TERMS AND CONDITIONS
+
+   A
+PPENDIX: How to apply the Apache License to y
+our work.
+
+      To apply the Apache License 
+to your work, attach the following
+      boil
+erplate notice, with the fields enclosed by b
+rackets "[]"
+      replaced with your own ide
+ntifying information. (Don't include
+      th
+e brackets!)  The text should be enclosed in 
+the appropriate
+      comment syntax for the 
+file format. We also recommend that a
+      f
+ile or class name and description of purpose 
+be included on the
+      same "printed page" 
+as the copyright notice for easier
+      iden
+tification within third-party archives.
+
+   C
+opyright 2026 JanNITI Project
+
+   Licensed un
+der the Apache License, Version 2.0 (the "Lic
+ense");
+   you may not use this file except i
+n compliance with the License.
+   You may obt
+ain a copy of the License at
+
+       http://w
+ww.apache.org/licenses/LICENSE-2.0
+
+   Unless
+ required by applicable law or agreed to in w
+riting, software
+   distributed under the Lic
+ense is distributed on an "AS IS" BASIS,
+   W
+ITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, 
+either express or implied.
+   See the License
+ for the specific language governing permissi
+ons and
+   limitations under the License.
+
+

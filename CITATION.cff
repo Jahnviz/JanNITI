@@ -1,0 +1,49 @@
+﻿cff-version: 1.2.0
+message: "If you use JanNI
+TI in your research, please cite it as below.
+"
+title: "JanNITI: A Grounded, Multilingual R
+AG Assistant for Indian Government Welfare Sc
+hemes"
+abstract: >-
+  JanNITI is a retrieval-
+augmented generation system that helps Indian
+
+  citizens discover welfare schemes, check e
+ligibility, and understand
+  risky clauses in
+ their own language. It integrates structured
+ scheme
+  extraction, hybrid dense+lexical re
+trieval, an explainable eligibility
+  engine,
+ a faithfulness (hallucination) guard, CUAD-s
+tyle risky-clause
+  detection, and a pluggabl
+e multilingual layer — combining capabiliti
+es
+  that prior work demonstrated only in iso
+lation.
+authors:
+  - family-names: "JanNITI P
+roject"
+    given-names: ""
+version: 0.1.0
+da
+te-released: "2026-06-19"
+license: Apache-2.0
+
+keywords:
+  - retrieval-augmented generation
+
+  - large language models
+  - government wel
+fare schemes
+  - multilingual NLP
+  - India
+ 
+ - eligibility reasoning
+repository-code: "ht
+tps://github.com/your-org/janniti"
+
+
